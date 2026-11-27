@@ -16,7 +16,7 @@ Four leading words carry the procedure:
 
 ## Setup
 
-Read `~/.claude/redstack.json`. Its `profile` key names the owner's answer profile; its `scope.minimal` list, if present, names project paths where the owner works on someone else's code (see `references/classes.md`, "Scope"). Read the profile once per session, before the first question. No config or no profile: run on the universal classes in `references/classes.md` alone, and say so in the first assumption line.
+Read `~/.claude/redstack.json`. Its `profile` key names the owner's answer profile; its `scope.minimal` list, if present, names project paths where the owner works on someone else's code, and `scope.own` names paths that are the owner's own even when they look shared (see `references/classes.md`, "Scope"). Read the profile once per session, before the first question. No config or no profile: run on the universal classes in `references/classes.md` alone, and say so in the first assumption line.
 
 ## Procedure
 

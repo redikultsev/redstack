@@ -50,13 +50,15 @@ red-judgment works on its universal classes out of the box. It gets much better 
 {
   "profile": "~/notes/answer-profile.md",
   "scope": {
-    "minimal": ["~/work/client-repo"]
+    "minimal": ["~/work/client-repo"],
+    "own": ["~/code/startup-with-a-partner"]
   }
 }
 ```
 
 - `profile`: a Markdown file with your classes (what you always approve, what you always want to be asked) and a `## Correction log` the agent appends to. A starting template: [`evals/profile-template.md`](evals/profile-template.md). Build it from your own sessions; keep it out of public repositories.
 - `scope.minimal`: projects where you work on someone else's code; there the agent treats every routine permission as unanchored and asks.
+- `scope.own`: your own projects that look shared (a partner, a shared `develop`); the agent keeps full autonomy there.
 
 ## Evals
 
