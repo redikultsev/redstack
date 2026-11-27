@@ -1,6 +1,6 @@
 {
   "name": "redstack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "RedMod working mode plus red-judgment: predict the owner's answer before asking, act when the prediction is anchored and reversible, ask well when it is not.",
   "author": {
     "name": "redikultsev",
